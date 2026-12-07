@@ -1,120 +1,52 @@
-# Assignment 20 - Recommendation System
+# Movie Recommendation System — GenAI Assignment
 
-## Dataset
+A content-based movie recommendation app built with Streamlit. It cleans movie overview text, transforms it with TF-IDF and ranks similar movies using cosine similarity.
 
-TMDB 5000 Movie Dataset
+## Features / project scope
 
-Dataset Link:
-https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
-Render link: https://genai-assignment20-devraj0.onrender.com/
----
+Loads a movie dataset from CSV; preprocesses overview text; builds unigram/bigram TF-IDF features; calculates cosine similarity; provides a Streamlit selector and returns similar movie titles. Recommendations are based on description similarity, not user ratings or collaborative filtering.
 
-## Project Type
+## Technology stack
 
-Content-Based Movie Recommendation System
+Python, Streamlit, pandas, scikit-learn.
 
----
+## Getting started
 
-## Features
+### Prerequisites
 
-- Text preprocessing
-- TF-IDF Vectorization
-- Cosine Similarity
-- Recommendation Function
-- Streamlit User Interface
+- Python 3.9 or later
+- pip
+- Git
 
----
-
-## Tasks Completed
-
-### Task 1
-Load dataset using Pandas
-
-### Task 2
-Text preprocessing
-
-### Task 3
-TF-IDF vectorization
-
-### Task 4
-Cosine similarity calculation
-
-### Task 5
-Recommendation function
-
-### Task 6
-Streamlit UI
-
-### Task 7
-Git & GitHub setup
-
-### Task 8
-Render deployment
-
-### Task 9
-Final validation
-
----
-
-## How To Run
-
-Install packages:
+### Clone and install
 
 ```bash
+git clone https://github.com/Dev-raj3868/GenAI-Assignment20-DevRaj.git
+cd GenAI-Assignment20-DevRaj
+python -m venv .venv
+# Activate the virtual environment, then:
 pip install -r requirements.txt
 ```
 
-Run application:
+### Run locally
 
 ```bash
 streamlit run app.py
 ```
 
----
+For JavaScript projects, check the package manifest for the exact available scripts. For Python projects, keep the dataset files in the expected project-relative locations.
 
-## GitHub Commands
+## Data, configuration and security
 
-```bash
-git init
+- Do not commit private credentials, access tokens or API keys.
+- Confirm dataset provenance, field definitions and usage rights before redistributing data.
+- For model-based recommendations, document the algorithm and known limitations; do not claim accuracy that has not been evaluated.
+- Replace placeholder content with accurate current programme details before publishing a training site.
 
-git add .
+## License
 
-git commit -m "Assignment 20"
+All rights are reserved. See [LICENSE](./LICENSE) for viewing and evaluation restrictions.
 
-git branch -M main
+## Author
 
-git remote add origin YOUR_GITHUB_REPO
-
-git push -u origin main
-```
-
----
-
-## Render Deployment
-
-1. Create Render account
-2. Connect GitHub
-3. Select repository
-4. Build Command:
-
-```bash
-pip install -r requirements.txt
-```
-
-5. Start Command:
-
-```bash
-streamlit run app.py --server.port $PORT --server.address 0.0.0.0
-```
-
-6. Deploy
-
----
-
-## Learning Outcomes
-
-- Content Based Recommendation
-- TF-IDF
-- Cosine Similarity
-- Streamlit Deployment
-- GitHub Integration
+**Dev Raj** · [GitHub](https://github.com/Dev-raj3868)
